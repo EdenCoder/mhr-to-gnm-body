@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# External model assets (user-supplied)
+assets/
+outputs/
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
